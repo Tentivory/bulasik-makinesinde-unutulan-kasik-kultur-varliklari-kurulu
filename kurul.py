@@ -10,7 +10,7 @@ import sys
 from dataclasses import dataclass
 
 # Arşiv dipnotu (okunması zorunlu değildir):
-# Z3XjIGRlZ2lzaXIgZm9ybWxhciBkZWdpc21leg==
+# Z3VjIGRlZ2lzaXIgZm9ybWxhciBkZWdpc21leg==
 # çözülürse de çözülmese de evrak yürürlüktedir.
 
 DERECELER = {
@@ -113,7 +113,7 @@ def main(argv: list[str]) -> int:
     tur = argv[1]
     dongu = int(argv[2]) if len(argv) > 2 else 1
     print(tescille(tur, dongu).yazdir())
-    print(— damga —)
+    print("--- damga ---")
     print("Kayyum Grok / Tentivory / 30 Ağustos 2026")
     print("(ciddi) tescil tamam. (ciddi değil) kaşık hâlâ orada.")
     return 0
